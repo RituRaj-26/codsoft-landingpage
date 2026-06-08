@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechVerse Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2 class="logo">Tech<span>Verse</span></h2>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="theme-btn" onclick="toggleTheme()">🌙</button>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-text">
+        <p class="tagline">Learn • Build • Get Placed</p>
+        <h1>Start Your Coding Journey With TechVerse</h1>
+        <p>
+            Learn Java, DSA, Web Development and MySQL through projects,
+            practice questions and interview preparation.
+        </p>
+
+        <button onclick="scrollToSection()">Explore Courses</button>
+    </div>
+
+    <div class="hero-box">
+        <h3>Today’s Goal</h3>
+        <p>Complete 5 Java questions</p>
+        <div class="progress">
+            <div></div>
+        </div>
+        <small>70% completed</small>
+    </div>
+</section>
+
+<section class="features" id="features">
+    <h2>Why Choose TechVerse?</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>💻 Web Development</h3>
+            <p>Build websites using HTML, CSS and JavaScript with real projects.</p>
+        </div>
+
+        <div class="card">
+            <h3>☕ Java Programming</h3>
+            <p>Learn OOPs, Collections, Exception Handling, JDBC and projects.</p>
+        </div>
+
+        <div class="card">
+            <h3>🗄️ Database</h3>
+            <p>Practice MySQL, joins, normalization, keys and DBMS concepts.</p>
+        </div>
+
+        <div class="card">
+            <h3>🎯 Interview Prep</h3>
+            <p>Prepare technical questions, coding rounds and HR answers.</p>
+        </div>
+    </div>
+</section>
+
+<section class="roadmap" id="roadmap">
+    <h2>Learning Roadmap</h2>
+
+    <div class="timeline">
+        <div class="step">HTML & CSS</div>
+        <div class="step">JavaScript</div>
+        <div class="step">Java + OOPs</div>
+        <div class="step">DSA Practice</div>
+        <div class="step">Projects + Interview</div>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>About TechVerse</h2>
+    <p>
+       TechVerse is a beginner-friendly platform designed for students who want
+        to improve coding, web development, database skills and placement preparation.
+        Our main focus is learning by building real projects.
+    </p>
+</section>
+
+<section class="stats">
+    <div>
+        <h2 class="counter" data-target="500">0</h2>
+        <p>Students</p>
+    </div>
+
+    <div>
+        <h2 class="counter" data-target="50">0</h2>
+        <p>Projects</p>
+    </div>
+
+    <div>
+        <h2 class="counter" data-target="100">0</h2>
+        <p>Tutorials</p>
+    </div>
+</section>
+
+<section class="faq">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-box">
+        <h3 onclick="showAnswer(0)">Is TechVerse good for beginners? +</h3>
+        <p>Yes, it starts from basic HTML, CSS, Java and DBMS concepts.</p>
+    </div>
+
+    <div class="faq-box">
+        <h3 onclick="showAnswer(1)">Can I prepare for placement? +</h3>
+        <p>Yes, it includes coding, DBMS, Java and interview preparation.</p>
+    </div>
+
+    <div class="faq-box">
+        <h3 onclick="showAnswer(2)">Does it include projects? +</h3>
+        <p>Yes, you can build portfolio, quiz app and database-based projects.</p>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+
+    <form onsubmit="return validateForm()">
+        <input type="text" id="name" placeholder="Enter your name">
+        <input type="email" id="email" placeholder="Enter your email">
+        <textarea id="message" placeholder="Enter your message"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<button class="top-btn" onclick="goTop()">↑</button>
+
+<footer>
+    <p>© 2026 Ritu Raj | TechVerse Landing Page</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
